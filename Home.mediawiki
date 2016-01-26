@@ -1,5 +1,5 @@
 {|
-Basic Term Set ||Expanded Term Set||Definition||Plant Ontology Consortium terms 
+|-Basic Term Set ||Expanded Term Set||Definition||Plant Ontology Consortium terms 
 |-vegetative || vegetative || Stage of growth when vegetative structures are being produced. No reproductive structures present. || PO:0007134:vegetative growth 
 |- flowering || budding || Stage at which only flower buds are present. || PO:0007047:inflorescence detectable stage
 |- flowering || flowering || The stage at which any flower(s) on the plant are open. || PO:0007016:flowering
